@@ -1,0 +1,23 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Virtual environment
+venv/
+.venv/
+
+# Dataset
+flower_photos/
+data/
+
+# Model hasil training
+*.keras
+*.h5
+*.weights.h5
+
+# VS Code
+.vscode/
+
+# Jupyter
+.ipynb_checkpoints/
